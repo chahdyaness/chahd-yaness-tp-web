@@ -1,0 +1,115 @@
+#title {
+    text-align: center;
+    padding: 40px;
+    margin-top: 30px;
+    font-size: 40px;
+}
+body {
+    background-color: #f5f0e6;
+    border: 3px solid #8b7355;
+    margin: 20px;
+    padding: 20px;
+    min-height: 90vh;
+}
+
+#tete {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    align-items: center;
+    text-align: center;
+}
+
+#tete img {
+     width: 200px;
+    height: auto;
+}
+
+
+#task {
+    text-align: center;
+    margin: 20px;
+}
+
+#task input {
+    padding: 10px;
+    width: 250px;
+}
+
+#add {
+    background-color: rgb(37, 1, 1);
+    color: rgb(165, 122, 106);
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+
+#categorie {
+    text-align: center;
+    margin: 20px;
+}
+
+button[name="toutes"] {
+    background-color: rgb(59, 56, 100);
+    color: azure;
+}
+
+button[name="actives"]{
+    background-color: rgb(245, 176, 211);
+    color: black;
+}
+
+button[name="terminées"] {
+    background-color: rgb(245, 176, 211);
+    color: black;
+}
+
+#categorie button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+
+#task-list {
+    width: 70%;
+    margin: 20px auto;
+    padding: 0;
+    list-style: none;
+}
+
+#task-list li {
+    background-color: rgb(245, 176, 211);
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#task-list li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+#task-list button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+input[type="checkbox"]:checked + span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 25px;
+}

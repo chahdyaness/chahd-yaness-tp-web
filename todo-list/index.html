@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <header id="tete">
+            <img src="image/watch.png">
+            <div id="titre">
+                <h1 id="title">To-Do List</h1>
+                <h3><i>Organise tes taches,réalise tes objectifs!</i></h3>
+
+            </div>
+            <img src="image/list.png">
+        </header>
+        <main>
+            <div id=task>
+            <input type="text" placeholder="add new task...">
+            <button id="add">+Ajouter</button>
+            </div>
+            <div id="categorie">
+                <button name="toutes">Toutes</button>
+                <button name="actives">Actives</button>
+                <button name="terminées">Terminées</button>
+            </div>
+            <ul id="task-list">
+            <li>
+            <input type="checkbox">
+            <span onclick="this.previousElementSibling.click()">apprendre langage c</span>
+            <button name="delete">supprimer</button>
+            <button name="edit">modifier</button>
+            </li>
+            <li>
+            <input type="checkbox">
+            <span onclick="this.previousElementSibling.click()">créer un site web</span>
+            <button name="delete">supprimer</button>
+            <button name="edit">modifier</button>
+            </li>
+            <li>
+            <input type="checkbox">
+            <span onclick="this.previousElementSibling.click()">lire un livre</span>
+            <button name="delete">supprimer</button>
+            <button name="edit">modifier</button>
+            </li>
+            <li>
+            <input type="checkbox">
+            <span onclick="this.previousElementSibling.click()">faire du sport</span>
+            <button name="delete">supprimer</button>
+            <button name="edit">modifier</button>
+
+            </li></ul>
+
+        </main>
+        <footer>
+             <p>Tâches restantes : <span id="remaining">0</span></p>
+
+        </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </body>
+</html>
