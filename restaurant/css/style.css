@@ -1,0 +1,279 @@
+ {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #fff2df;
+    color: #28180d;
+}
+
+/* Navigation */
+header {
+    background-color: #160e08;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #f5b83d;
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #f5b83d;
+}
+
+#hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: #f5b83d;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Accueil */
+#accueil {
+    background-image: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+}
+
+#accueil h1 {
+    font-size: 45px;
+    color: #f5b83d;
+}
+
+#accueil h2 {
+    font-size: 35px;
+    margin: 10px;
+}
+
+#accueil p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.bouton {
+    background-color: #f5b83d;
+    color: #160e08;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* Carte des plats */
+#menu-plats {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#menu-plats h2 {
+    font-size: 35px;
+    color: #6b300b;
+    margin-bottom: 30px;
+}
+
+.plats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.carte {
+    background-color: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #c9b59d;
+    transition: 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 18px #a88b68;
+}
+
+.carte img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.carte h3 {
+    margin: 12px;
+}
+
+.carte p {
+    color: #a45b00;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* À propos */
+#apropos {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+    background-color: #f8dfc3;
+}
+
+#apropos img {
+    width: 45%;
+    border-radius: 15px;
+}
+
+#apropos h2 {
+    color: #6b300b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#apropos p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#apropos h3 {
+    color: #a45b00;
+    margin-top: 15px;
+}
+
+/* Réservation */
+#reservation {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#reservation h2,
+#contact h2 {
+    color: #6b300b;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#formulaire {
+    margin-top: 25px;
+}
+
+#formulaire input {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #b9a38a;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#formulaire button {
+    display: block;
+    margin: 20px auto;
+    padding: 13px 30px;
+    background-color: #a45b00;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#formulaire button:hover {
+    background-color: #160e08;
+}
+
+#message {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Contact */
+#contact {
+    background-color: #f8dfc3;
+    padding: 35px;
+    text-align: center;
+}
+
+#contact p {
+    margin: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #160e08;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+    #hamburger {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background-color: #160e08;
+        position: absolute;
+        top: 75px;
+        right: 10px;
+        padding: 20px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .plats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #apropos {
+        flex-direction: column;
+    }
+
+    #apropos img {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .plats {
+        grid-template-columns: 1fr;
+    }
+
+    #accueil h1 {
+        font-size: 30px;
+    }
+
+    #formulaire input {
+        width: 90%;
+    }
+}

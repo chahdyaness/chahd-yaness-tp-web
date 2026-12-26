@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Merveille - Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2>La Merveille</h2>
+
+            <button id="hamburger">☰</button>
+
+            <ul id="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu-plats">Menu</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Accueil -->
+    <section id="accueil">
+        <h1>Bienvenue à La Merveille</h1>
+        <h2>Restaurant</h2>
+        <p>Savourez l'exception...</p>
+        <a href="#menu-plats" class="bouton">Découvrir notre carte</a>
+    </section>
+
+    <!-- Carte des plats -->
+    <section id="menu-plats">
+        <h2>Notre Carte</h2>
+
+        <div class="plats">
+
+            <div class="carte">
+                <img src="Image/pizza.png" >
+                <h3>Pizza Délice</h3>
+                <p>20 DT</p>
+            </div>
+
+            <div class="carte">
+                <img src="Image/pasta.png">
+                <h3>Pâtes Italiennes</h3>
+                <p>18 DT</p>
+            </div>
+
+            <div class="carte">
+                <img src="Image/burger.png" >
+                <h3>Burger Gourmet</h3>
+                <p>22 DT</p>
+            </div>
+
+            <div class="carte">
+                <img src="Image/fond.png" >
+                <h3>Fondant au Chocolat</h3>
+                <p>15 DT</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos">
+        <img src="Image/resto.png" >
+
+        <div>
+            <h2>À propos</h2>
+            <p>
+                La Merveille est un restaurant élégant qui vous propose
+                une cuisine raffinée, préparée avec des ingrédients frais
+                et une touche de passion.
+            </p>
+            <h3>Une expérience culinaire unique !</h3>
+        </div>
+    </section>
+
+    <!-- Réservation -->
+    <section id="reservation">
+        <h2>Réservation</h2>
+        <p>Réservez votre table facilement !</p>
+
+        <form id="formulaire">
+
+            <input type="text" id="nom" placeholder="Votre nom">
+
+            <input type="date" id="date">
+
+            <input type="number" id="personnes"
+                   placeholder="Nombre de personnes" min="1">
+
+            <button type="submit">Confirmer la réservation</button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Adresse : 25 Avenue des Saveurs, Tunis</p>
+        <p>Téléphone : +216 71 987 654</p>
+        <p>Email : contact@la-merveille.tn</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Horaires d'ouverture : Lundi - Dimanche : 11h00 - 23h00</p>
+        <p>Adresse : 25 Avenue des Saveurs, Tunis</p>
+        <p>Tél : +216 71 987 654</p>
+        <p>© 2026 La Merveille - Tous droits réservés</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
